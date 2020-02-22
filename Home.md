@@ -9,3 +9,5 @@ Here are some screenshots to give you an impression:
 ![](https://github.com/quarus/MacBomber-legacy/blob/master/Screenshots/macbomber4.jpeg)
 ![](https://github.com/quarus/MacBomber-legacy/blob/master/Screenshots/macbomber5.jpeg)
 ![](https://github.com/quarus/MacBomber-legacy/blob/master/Screenshots/macbomber6.jpeg)
+
+(this project was originally (and still is) hosted on [Sourceforge](https://sourceforge.net/projects/macbomber/)
