@@ -1,8 +1,8 @@
-MacBomber is one of my earliest projects. As a great fan of ClanBomber [Clanbomber](http://clanbomber.sourceforge.net) (a Bomberman clone for Linux) I just had to recreate it in 3D for macOS (or  "Mac OS X" as it was called back then in 2007 ;) ) 
+MacBomber is one of my earliest projects. As a great fan of ClanBomber [Clanbomber](http://clanbomber.sourceforge.net) (a Bomberman clone for Linux) I just had to recreate it in 3D for macOS (or  "Mac OS X" as it was called back then in 2007 ;)). 
 
-Please don't judge me over the code! I was young and dumb ;)
+The C++ source (yes, guess I was too scared of Objective-C) probably won't build anymore, and is here only for reference on how _not_ to do it. Please don't judge me ... I was young and dumb ;)
 
-Here are some screenshots:
+Here are some screenshots to give you an impression:
 
 ![](https://github.com/quarus/MacBomber-legacy/blob/master/Screenshots/macbomber0.jpeg)
 ![](https://github.com/quarus/MacBomber-legacy/blob/master/Screenshots/macbomber1.jpeg)
